@@ -9,6 +9,8 @@ Telegram中文群索引列表（言论自由版）Updated 2017.10
 👥🌐|👤 1520| 知乎 (https://t.me/zhihuwenda)  
 👥🌐|👤 1213| 关爱少女成长协会💃💃💃 (https://t.me/nicebowl)  
 👥🌐|👤 1199| Telegram交流群 (https://t.me/talktelegram)  
+📢🌐| 搜罗中文群频每日热榜 (https://t.me/souluo_hot)  
+📢🌐| 电报新手汉化与解除限制导航 (https://t.me/tg_newbie_guide)  
 👥🔐|👤 1095| ～现代前端魔法部～ (https://t.me/joinchat/A_f73D-XG22TD6HHwEBUoQ)  
 👥🔐|👤 931| 虛擬號碼交流群(Telegram 安全註冊方案) (https://t.me/joinchat/GD9qM0Ntg4NdKC3UTwwUFg)  
 📢🌐|👤 703| ../中国地震台网速报/ ~ //BC/ (https://t.me/BC_CEIC)  
